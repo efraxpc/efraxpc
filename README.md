@@ -20,4 +20,4 @@
 
 ## Vamos conversar
 
-Interessado em IA generativa, agentes e automação com Microsoft? Me chame no LinkedIn.
+Interessado em IA generativa, agentes e automação com Microsoft? Me chame no [LinkedIn](https://www.linkedin.com/in/efrain-colmenares-guerrero).
